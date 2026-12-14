@@ -1,0 +1,20 @@
+{
+  "name": "universal-telegram-downloader-bot",
+  "version": "1.0.0",
+  "description": "بوت تليجرام متكامل للتحميل من جميع المنصات الاجتماعية والروابط المباشرة مع لوحات تحكم متقدمة",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "count": "node scripts/countButtons.mjs"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "dotenv": "^16.6.1",
+    "ffmpeg-static": "^5.3.0",
+    "grammy": "^1.48.0"
+  }
+}
